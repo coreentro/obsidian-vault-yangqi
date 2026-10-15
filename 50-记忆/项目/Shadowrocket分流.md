@@ -54,7 +54,7 @@ tags:
 
 ## 📍 当前进度
 
-基本可用。`2026-10-15` 已给 `metaaivm.com` 加代理例外，Muse 聊天页能进。`hebust.edu.cn` 仍是直连例外。遗留：部分成人站 TLS 断连（节点侧）；deepflood 等 CF 站偶发真人验证。
+基本可用。`2026-10-15` 已给 `metaaivm.com` 加代理例外，Muse 聊天页能进。`hebust.edu.cn` 仍是直连例外。同日晚：用户报全站慢。实测校园网网关 6–12ms 不丢包，百度约 0.1s；境外走洛杉矶 DMIT，Google 小请求约 1s，下载约 4 Mbps。不是规则坏了。遗留：部分成人站 TLS 断连（节点侧）；deepflood 等 CF 站偶发真人验证。
 
 ## ❌ 失败方案
 
