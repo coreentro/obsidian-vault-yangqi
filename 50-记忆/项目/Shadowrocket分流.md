@@ -1,6 +1,6 @@
 ---
 created: 2026-08-17
-updated: 2026-09-06
+updated: 2026-10-15
 type: 项目记忆
 status: 暂停
 tags:
@@ -37,6 +37,7 @@ tags:
 - `2026-08-20`：`Basic.db` 增加 `DOMAIN-SUFFIX,justwoker.icu,PROXY,force-remote-dns`，`api.justwoker.icu/wallet` 恢复 200（New API）。未改 FINAL、未切配置。
 - `2026-08-20`：同法再加 `htai91.com` / `gorouter.app` / `tabitoken.com`（均 CF+New API），全部 200。`jianzhile.vip` 本来就通，无需规则。
 - `2026-09-06`：`yjsxy.web.hebust.edu.cn` Chrome `ERR_TUNNEL`。权威 NS 活着（CERNET `202.206.64.189`）。加 `DOMAIN-SUFFIX,hebust.edu.cn,DIRECT`（不是 PROXY），编译后用户同意重载隧道 → 200 标题「河北科技大学_研究生院」。百度仍直连快。
+- `2026-10-15`：muse.ai 页面能开、聊天打不开。真因是虚拟机域名 `hatch.metaaivm.com` CONNECT 503（名单漏了）。终端读不到 `Basic.db`，改用 `.sgmodule` 安装 `DOMAIN-SUFFIX,metaaivm.com,PROXY,force-remote-dns`。`Basic.db.rule` 16:04 重编译，未关 VPN。Chrome 标题从「Muse」变为「Chat — Muse」。
 - 流程已做成 skill `chrome-err-tunnel-fix`（Chrome ERR_TUNNEL 单站：权威 NS → 加例外 → 禁关 VPN）。
 
 ## 🔑 规则生效链（`2026-08-20` 挖清）
@@ -53,7 +54,7 @@ tags:
 
 ## 📍 当前进度
 
-基本可用。`hebust.edu.cn` 已进 Basic **直连**例外；`justwoker.icu` 等仍是代理例外。遗留：部分成人站 TLS 断连（节点侧）；deepflood 等 CF 站偶发真人验证。
+基本可用。`2026-10-15` 已给 `metaaivm.com` 加代理例外，Muse 聊天页能进。`hebust.edu.cn` 仍是直连例外。遗留：部分成人站 TLS 断连（节点侧）；deepflood 等 CF 站偶发真人验证。
 
 ## ❌ 失败方案
 
