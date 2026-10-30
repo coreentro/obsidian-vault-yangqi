@@ -39,7 +39,7 @@ Hermes Agent 作为主力入口，需要接多个自定义中转、维护技能�
 
 ## 📍 当前进度
 
-`2026-10-30` Claude 订阅接入进行中：独立目录 `~/.hermes/claude-subscription-login` 已完成 Claude Pro 官方登录，未改现有 Claude Code 中转。官方 DirectSDK 插件尚未安装和真实调用：Hermes 另一进程正在更新/补全依赖，存在 source-completion-pending；运行版本 stamp 显示 0.21.0、低于插件门槛 0.21.4，虽然当前 Git 代码包含插件所需核心提交。已取到官方 v0.22.5 标签，真实 Git 版本识别为 0.22.5，但 stamp 尚未更新；应等另一进程结束并确认更新完成后再处理，勿强行绕过版本门槛。
+`2026-10-30` Claude 订阅接入完成：独立目录 `~/.hermes/claude-subscription-login` 已完成 Claude Pro 官方登录；Hermes 另一进程完成更新后版本识别为 0.22.5，通过插件门槛；官方 DirectSDK 插件已安装并启用（`~/.hermes/plugins/claude-subscription-directsdk-experimental`），`claude_config_dir` 已指向独立登录目录；真实调用验证通过：`hermes chat -q "用一句话说明 2+3 等于多少" --provider claude-subscription-directsdk-experimental -m sonnet` 返回「2+3 等于 5」，订阅用量显示 2% 已用（本次会话）。原有 Claude Code 中转未改动。
 
 `2026-09-04` AgentRouter 站点目录 = `claude-opus-4-8`、`claude-opus-5`、`deepseek-v4-flash`、`glm-5.3`、`gpt-5.6-sol`。直连冒烟：后三个 chat + messages 均 200 回 `OK`；两个 Claude 模型两条 key 都是 **402 预算池额度耗尽**（目录仍列出，不是本地配置错）。桌面端选择器要**完全退出再打开**才看得到新模型。
 
