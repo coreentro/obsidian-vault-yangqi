@@ -30,7 +30,7 @@ Hermes Agent 作为主力入口，需要接多个自定义中转、维护技能�
 
 ## ✅ 已完成
 
-- `2026-10-30` 新增 Dots 第二条配置 `custom:dots-2`，使用 `.env` 中的 `DOTS_SECOND_API_KEY`，保留原 `dots` 及默认模型；官方模型 `dots3-note-prev`。直连接口的文本、流式输出、工具调用均成功；当时 Hermes 正在另一进程更新，端到端调用被 `update_paused` 阻塞，待更新结束复测。
+- `2026-10-30` **Claude 订阅接入完成**：独立目录 `~/.hermes/claude-subscription-login` 完成 Claude Pro 官方登录；官方 DirectSDK 插件安装并启用（`~/.hermes/plugins/claude-subscription-directsdk-experimental`），`claude_config_dir` 已指向独立登录目录；真实调用验证通过（`hermes chat -q "用一句话说明 2+3 等于多少" --provider claude-subscription-directsdk-experimental -m sonnet` →「2+3 等于 5」），订阅用量 2%。原有 Claude Code 中转未改动。
 - 建立 `custom_providers` 机制，桌面端输入框旁选择器按 `name` 分组。
 - `muyuan.do`（`custom:muyuan/gpt-5.6-sol`）接入成功，靠 `extra_headers` 的 `UA=codex_cli_rs*` 绕过限制。
 - `2026-08-20` 接入 `DigitalGleam`（`ai.digitalgleam.pp.ua`）：密钥在 `.env` 的 `DIGITALGLEAM_API_KEY`，`config.yaml` 用 `key_env` 引用；**未改** `model.default`（仍是 `grok-4.6` / `xai-oauth`）。
