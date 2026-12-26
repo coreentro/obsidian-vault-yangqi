@@ -36,6 +36,18 @@
             }
           },
           {
+            "id": "50053b213d8c35b5",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.15.1"
+            }
+          },
+          {
             "id": "5c992e291e5ebf0b",
             "type": "leaf",
             "state": {
@@ -48,7 +60,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -107,7 +119,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298.5
+    "width": 298.5,
+    "collapsed": true
   },
   "right": {
     "id": "3a42b0f048f82602",
@@ -215,7 +228,7 @@
       "obsidian-importer:Open Importer": false
     }
   },
-  "active": "8b7b11874846bb6d",
+  "active": "50053b213d8c35b5",
   "lastOpenFiles": [
     "青年实干家.md",
     "40-档案/claude-import-2026-08-23/conversations/conversation-134878fb-9e6c-45f2-92c2-7b792e795f9e.md",
